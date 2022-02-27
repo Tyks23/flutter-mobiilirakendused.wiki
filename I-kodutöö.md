@@ -1,0 +1,1 @@
+Flutteri paigaldus ja IDE setup oli täpselt samamoodi nagu Flutteri dokumentatsioonis kirjas. Midagi keerulist kokkuvõttes polnud, allalaadimised võtsid ainult veits kaua aega. Kasutasin Flutteri enda konsooli asemel cmd'd, seega path variable oli ka vaja lisada, et asjad töötaksid. 💯 
